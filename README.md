@@ -10,3 +10,5 @@ This design is frontend only using React-vite and Tailwind CSS and it does not i
 # Author
 
 Mario Dave - Frontend Developer(React)
+
+  
